@@ -46,8 +46,6 @@ p a{color:var(--kemik)}
 .dizi a{position:absolute;left:var(--l);top:var(--t);width:var(--w);aspect-ratio:var(--a)}
 .dizi img,.dizi canvas{position:absolute;inset:0;width:100%;height:100%;user-select:none;-webkit-user-select:none}
 .dizi a.hazir picture{visibility:hidden}
-.dizi .k-palyaco{animation:suzul 5.6s ease-in-out infinite alternate}
-@keyframes suzul{from{transform:translateY(-1.1%) rotate(-.5deg)}to{transform:translateY(1.1%) rotate(.5deg)}}
 @media(max-height:480px){.sahne{height:53vw}}
 @media(max-width:640px){
   .sahne{height:max(92svh,200vw)}
