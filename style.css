@@ -41,7 +41,7 @@ p a{color:var(--kemik)}
 .meydan{position:absolute;left:0;right:0;bottom:0;aspect-ratio:2560/1220}
 .meydan .gok{position:absolute;left:0;top:0;width:100%;height:118.1%;object-fit:cover;z-index:-3;-webkit-mask-image:linear-gradient(transparent,#000 16%);mask-image:linear-gradient(transparent,#000 16%)}
 .meydan .arka{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-.meydan h1{position:absolute;z-index:-2;left:var(--pad);right:var(--pad);top:9.5%;margin:calc(max(0px,min(100svh,74vw) - 47.66vw)*-.08) 0 0 -.02em;font-weight:800;font-size:15.7vw;line-height:.9;letter-spacing:-.055em;white-space:nowrap;color:#fff4e4}
+.meydan h1{position:absolute;z-index:-2;left:var(--pad);right:var(--pad);top:9.5%;margin:calc(max(0px,min(100svh,74vw) - 47.66vw)*-.08) 0 0 -.02em;font-weight:800;font-size:15.05vw;line-height:.9;letter-spacing:-.055em;white-space:nowrap;color:#fff4e4}
 .dizi{position:absolute;inset:0}
 .dizi a{position:absolute;left:var(--l);top:var(--t);width:var(--w);aspect-ratio:var(--a)}
 .dizi img,.dizi canvas{position:absolute;inset:0;width:100%;height:100%;user-select:none;-webkit-user-select:none}
